@@ -24,10 +24,27 @@ _Instanced Rest, this contains managers and methods for basic functionality, lik
 
 `RestInstance#ecoManager` - Contains Eco Manager instanced class, actually... it's useless
 > Returns `EcoManager`
-## Methods
-### Sample Method
+### User Manager
 
-`SampleClass#sampleMethod` - Sample Description
-> Parameters
-* initSampleID - Sample Param description
-> Returns `SampleReturn`
+`RestInstance#userManager` - Contains User Manager instanced class
+> Returns `UserManager`
+### Bank Manager
+
+`RestInstance#bankManager` - Contains Bank Account Manager instanced class
+> Returns `BankManager`
+### Inventory Manager
+
+`RestInstance#inventoryManager` - Contains Inventory Manager instanced class
+> Returns `InventoryManager`
+### Item Manager
+
+`RestInstance#itemManager` - Contains Item Manager instanced class
+> Returns `ItemManager`
+### Shop Manager
+
+`RestInstance#shopManager` - Contains Shop Manager instanced class
+> Returns `ShopManager`
+### Transaction Manager
+
+`RestInstance#transactionManager` - Contains Transactions Manager instanced class
+> Returns `TransactionManager`
