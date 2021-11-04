@@ -2,7 +2,7 @@
 # Eco Manager
 * `new EcoManager(rest)`
 
-_A basic manager, contains useful methods or aside things, actually.... its useless_
+_A basic manager, contains useful methods or aside things, actually.... its useless xd_
 ## Properties
 ### Rest
 
