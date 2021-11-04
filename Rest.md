@@ -4,7 +4,7 @@ Classes
 
 ***
 # Rest
-* `new Rest(Client)`
+* `new Rest(Client);`
 
 _This is the most basic object in the library, this is used by RestInstance and is not useful for further developing_
 ## Properties
